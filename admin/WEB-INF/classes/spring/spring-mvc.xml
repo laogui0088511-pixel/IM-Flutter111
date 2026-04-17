@@ -13,7 +13,9 @@
     <!-- 启动注解驱动的spring MVC功能,注册请求url和注解POJO类方法的映射-->
     <mvc:annotation-driven />
     <!-- 自动扫描 -->
-    <context:component-scan base-package="project.web.admin" />
+    <context:component-scan base-package="project.web.admin">
+        <context:exclude-filter type="regex" expression="project\.web\.admin\.controller\.upload\..*" />
+    </context:component-scan>
     <!-- 对模型视图名称的解析,在请求时模型视图名称添加前后缀 -->
     <bean id="viewResolver" class="org.springframework.web.servlet.view.InternalResourceViewResolver">
         <property name="viewClass" value="org.springframework.web.servlet.view.JstlView" />

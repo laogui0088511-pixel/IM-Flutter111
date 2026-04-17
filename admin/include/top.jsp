@@ -132,14 +132,6 @@
 								 || security.isResourceAccessible('OP_GOODS_CHECK')
 								 || security.isResourceAccessible('OP_GOODS_OPERATE')}">
 
-						<li>
-							<a href="<%=dmUrl%>/download/#/commodity-library?url=<%=adminUrl%>">
-								<i class="fa falist fa-columns"></i>
-								<span class="sp-title">商品管理</span>
-								<span class="automonitor_approve_order_untreated_cout badge label-danger" style="display: none">0</span>
-							</a>
-						</li>
-
 					</c:if>
 
 

@@ -1,0 +1,7 @@
+.git
+.gitignore
+.DS_Store
+mall-tool/
+download_bak_*
+*_backup/
+*.zip

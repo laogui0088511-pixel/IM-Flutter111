@@ -242,23 +242,6 @@
 		function addTab(title, href, isFresh) {
 			var oldHref = href;
 
-			if(oldHref == '<%=dmUrl%>/download/#/?url=<%=adminUrl%>'){
-				$.ajax({
-					url: "<%=basePath%>/mall/order/getloginPartyId.action",
-					type: 'POST',
-					// contentType: "application/json",
-					traditional: true,
-					async:false,
-					success: function (data) {
-						if (data.code === 200) {
-							var newOldHerf = oldHref + '&loginPartyId=' + data.loginPartyId + '&username=' + data.loginName;
-							oldHref = newOldHerf;
-						}
-					}
-				});
-
-			}
-
 			var href = href.split("?").length == 2 ? href.split("?")[0] : href;
 			var hasIndex = -1;
 
@@ -300,18 +283,9 @@
 				//iframe无刷新
 				$("iframe").hide();
 				var index = $("iframe").length;
-				var ifr_html;
-
-				if(oldHref == '<%=dmUrl%>/download/#/commodity-library?url=<%=adminUrl%>'){
-
-					ifr_html = '<iframe style="width: 100%;  min-height: 1000px;" src="' +
-							oldHref + '" frameborder="0" scrolling="yes" marginheight="0" marginwidth="0" onLoad="iFrameHeight(' +
-							index + ')"></iframe>'
-				} else {
-					ifr_html = '<iframe style="width: 100%; min-height: 1000px;" src="' +
-							oldHref + '" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" onLoad="iFrameHeight(' +
-							index + ')"></iframe>'
-				}
+				var ifr_html = '<iframe style="width: 100%; min-height: 1000px;" src="' +
+						oldHref + '" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" onLoad="iFrameHeight(' +
+						index + ')"></iframe>'
 
 
 				// var ifr_html = '<iframe style="width: 100%; min-height: 1000px;" src="' +

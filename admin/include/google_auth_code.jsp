@@ -4,9 +4,11 @@
 
 <%
 String path = request.getContextPath();
-//String basePath = request.getScheme()+"://"+request.getServerName()+":"+request.getServerPort()+path+"/";
-String basePath = "https://"+request.getServerName()+":443"+path+"/";
-    String base = "http://" + request.getServerName() + ":"+request.getServerPort()+"/";
+java.util.ResourceBundle res = java.util.ResourceBundle.getBundle("config");
+String adminUrl = res.getString("backstage_url");
+String dmUrl = res.getString("dm_url");
+String basePath = adminUrl.endsWith("/") ? adminUrl : adminUrl + "/";
+String base = dmUrl.endsWith("/") ? dmUrl : dmUrl + "/";
 //    String username = SecurityAppUserHolder.gettUsername();
 %>
 <!DOCTYPE html>

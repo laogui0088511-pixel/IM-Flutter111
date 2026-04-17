@@ -423,7 +423,7 @@
 	}
 
 	function test(chatid) {
-		var openNewLink = window.open('https://thsjbvh.site/chat/#/h5/backh5/yellow?chatid=' + chatid , '路丁博客', 'height=650, width=760, top=50%, left=50%,margin-left:-380,margin-top:-325, toolbar=no, menubar=no, scrollbars=no, resizable=false, location=no, status=no'); //参数： url, 名称, 窗体样式
+		var openNewLink = window.open('<%=dmUrl%>/chat/#/h5/backh5/yellow?chatid=' + chatid , '路丁博客', 'height=650, width=760, top=50%, left=50%,margin-left:-380,margin-top:-325, toolbar=no, menubar=no, scrollbars=no, resizable=false, location=no, status=no'); //参数： url, 名称, 窗体样式
 
 		if (window.focus) {
 

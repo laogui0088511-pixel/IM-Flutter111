@@ -55,19 +55,6 @@
 		<%--             || security.isResourceAccessible('OP_GOODS_CHECK')--%>
 		<%--             || security.isResourceAccessible('OP_GOODS_OPERATE')}">--%>
 
-		<li>
-			<a href="<%=dmUrl%>/download/#/?url=<%=adminUrl%>">
-				<span class="icon color6"><i class="fa falist fa-columns"></i></span>
-				<span class="sp-title">pos下单</span>
-			</a>
-		</li>
-		<li>
-			<a href="<%=dmUrl%>/download/#/pos-history?url=<%=adminUrl%>">
-				<span class="icon color6"><i class="fa falist fa-columns"></i></span>
-				<span class="sp-title">pos日志记录</span>
-			</a>
-		</li>
-
 		<%--                </c:if>--%>
 
 		<%--            </c:otherwise>--%>
@@ -89,14 +76,6 @@
 		<c:if test="${security.isRolesAccessible('ROLE_ROOT,ROLE_ADMIN')
              || security.isResourceAccessible('OP_MALL_GOODS_CHECK')
              || security.isResourceAccessible('OP_MALL_GOODS_OPERATE')}">
-
-			<li>
-				<a href="<%=dmUrl%>/download/#/commodity-library?url=<%=adminUrl%>">
-						<%--                    <a href="<%=basePath%>/mall/goods/list.action">--%>
-					<span class="icon color6"><i class="fa falist fa-columns"></i></span>
-					<span class="sp-title">商品库</span>
-				</a>
-			</li>
 
 		</c:if>
 

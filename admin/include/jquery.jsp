@@ -3,8 +3,9 @@
 
 <%
 String path = request.getContextPath();
-//String basePath = request.getScheme()+"://"+request.getServerName()+":"+request.getServerPort()+path+"/";
-String basePath = "https://"+request.getServerName()+":443"+path+"/";
+java.util.ResourceBundle res = java.util.ResourceBundle.getBundle("config");
+String adminUrl = res.getString("backstage_url");
+String basePath = adminUrl.endsWith("/") ? adminUrl : adminUrl + "/";
 %>
 %
 <script type="text/javascript">
